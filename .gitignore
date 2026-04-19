@@ -1,0 +1,16 @@
+# --- Frontend ---
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# --- Backend ---
+backend/__pycache__/
+backend/*.py[cod]
+backend/.env
+backend/venv/
+backend/.venv/
+
+# --- System ---
+.DS_Store
+*.log
